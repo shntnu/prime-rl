@@ -80,6 +80,8 @@ def write_subconfigs(config: RLConfig, output_dir: Path) -> None:
 
 def check_gpus_available(gpu_ids: list[int]) -> None:
     """Raise error if there are existing processes on the specified GPUs."""
+    if os.environ.get("PRIME_RL_SKIP_GPU_CHECK") == "1":
+        return
     pynvml.nvmlInit()
 
     occupied = []
