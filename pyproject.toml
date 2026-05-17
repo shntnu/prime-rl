@@ -63,6 +63,7 @@ envs = [
     "aime2025",
     "alphabet-sort",
     "code-env",
+    "hello-rlm-v1",
     "color-codeword",
     "deepdive",
     "gpqa",
@@ -129,6 +130,7 @@ members = [
     "deps/verifiers/environments/alphabet_sort",
     "deps/verifiers/environments/math_python",
     "deps/verifiers/environments/reverse_text",
+    "deps/verifiers/environments/hello_rlm_v1",
     "deps/verifiers/environments/wiki_search",
     "deps/research-environments/environments/aime2024",
     "deps/research-environments/environments/aime2025",
@@ -198,6 +200,7 @@ aime2024 = { workspace = true }
 aime2025 = { workspace = true }
 alphabet-sort = { workspace = true }
 code-env = { workspace = true }
+hello-rlm-v1 = { workspace = true }
 color-codeword = { workspace = true }
 deepdive = { workspace = true }
 gpqa = { workspace = true }
